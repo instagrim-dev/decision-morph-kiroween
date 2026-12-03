@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:02.875
+I’m planning maintenance
+for this archive.
+
+00:00:02.930 --> 00:00:05.962
+I have thirty minutes before
+it needs to be back online.
+
+00:00:06.017 --> 00:00:08.193
+I’ll start with a full index rebuild.
+
+00:00:10.036 --> 00:00:12.107
+The rebuild takes twenty-four minutes.
+
+00:00:12.162 --> 00:00:14.063
+That leaves six minutes to spare.
+
+00:00:14.118 --> 00:00:16.412
+What happens if my window gets shorter?
+
+00:00:18.191 --> 00:00:21.721
+Now I have ten minutes.
+The rebuild still needs twenty-four.
+
+00:00:21.880 --> 00:00:24.149
+The old decision stays here as a ghost.
+
+00:00:24.204 --> 00:00:26.086
+The backup check is still valid.
+
+00:00:27.795 --> 00:00:29.961
+A smaller update takes eight minutes.
+
+00:00:30.016 --> 00:00:33.899
+I have two minutes to spare,
+and the rest of the rebuild can wait.
+
+00:00:35.386 --> 00:00:38.974
+If I get the original window back,
+I can restore that branch.
+
+00:00:39.058 --> 00:00:40.705
+The full rebuild fits again.
+
+00:00:40.897 --> 00:00:44.250
+I can still see what I chose
+when I only had ten minutes.

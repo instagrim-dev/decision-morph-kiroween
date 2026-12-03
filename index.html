@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ec">
+  <title>Decision Morph · The Midnight Archive</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <div class="wordmark"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>Decision Morph</div>
+      <button id="reset" class="quiet" hidden>Start over <span aria-hidden="true">↺</span></button>
+    </div>
+  </header>
+  <main>
+    <header class="intro">
+      <div class="kicker"><span class="rule"></span> Maintenance scenario</div>
+      <h1>The Midnight <em>Archive</em></h1>
+      <p>The archive closes at midnight. Choose which index work fits before the doors reopen.</p>
+    </header>
+    <div class="workbench">
+      <section class="instrument" aria-labelledby="window-title">
+        <div class="instrument-head"><h2 id="window-title">Maintenance window</h2><span aria-hidden="true" class="instrument-star">✧</span></div>
+        <div class="dial-shell" aria-hidden="true">
+          <canvas id="dial" width="350" height="252"></canvas>
+          <div class="readout"><span id="minutes"></span><small>minutes</small></div>
+        </div>
+        <p class="sr-only" id="window-description"></p>
+        <div class="instrument-footer"><span class="dial-key"></span><span id="dial-caption"></span></div>
+      </section>
+      <section class="decision" aria-labelledby="plan-title">
+        <div class="section-top"><span class="section-label">Decision record</span><span id="phase-tag"></span></div>
+        <div id="decision-content"></div>
+        <div class="backup" id="backup"></div>
+      </section>
+    </div>
+    <section class="ledger" aria-labelledby="history-title">
+      <div class="ledger-head"><h2 id="history-title">Branch history</h2><span id="branch-count"></span></div>
+      <div id="history"></div>
+    </section>
+    <p class="sr-only" role="status" id="announcement"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

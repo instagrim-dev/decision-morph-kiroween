@@ -1,0 +1,11 @@
+Decision Morph
+
+I’m planning maintenance for this archive. I have thirty minutes before it needs to be back online. I’ll start with a full index rebuild.
+
+The rebuild takes twenty-four minutes. That leaves six minutes to spare. What happens if my window gets shorter?
+
+Now I have ten minutes. The rebuild still needs twenty-four. The old decision stays here as a ghost. The backup check is still valid.
+
+A smaller update takes eight minutes. I have two minutes to spare, and the rest of the rebuild can wait.
+
+If I get the original window back, I can restore that branch. The full rebuild fits again. I can still see what I chose when I only had ten minutes.
