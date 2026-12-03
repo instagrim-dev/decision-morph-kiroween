@@ -2,7 +2,7 @@
 
 A maintenance lead has 30 minutes to rebuild the search index at the Midnight Archive. When the window drops to ten minutes, the app shows exactly which decision expired and keeps the completed backup check valid.
 
-[Play Decision Morph](https://instagrim-dev.github.io/decision-morph-kiroween/) · [Watch the 46-second captioned demo](https://instagrim-dev.github.io/decision-morph-kiroween/demo/walkthrough.mp4) · [English captions](demo/walkthrough.en.vtt) · [Transcript](demo/transcript.txt)
+[Play Decision Morph](https://instagrim-dev.github.io/decision-morph-kiroween/) · [Watch the 46-second captioned demo on YouTube](https://www.youtube.com/watch?v=yA38FfPjHrI) · [Download the MP4](https://instagrim-dev.github.io/decision-morph-kiroween/demo/walkthrough.mp4) · [English captions](demo/walkthrough.en.vtt) · [Transcript](demo/transcript.txt)
 
 ## Run locally
 
